@@ -8,7 +8,7 @@ unless the scope genuinely grows.
 
 Roadmap (if any): `PLAN.md`.
 
-> Native runtime: Windows, git bash + PowerShell 7. Node 20+.
+> Native runtime: macOS (zsh). Node 20+.
 
 ---
 
