@@ -1,0 +1,110 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { siteConfig } from '../config/site';
+import { version, releaseNotesUrl } from '../config/release';
+
+const { support } = siteConfig;
+const repo = support.repo;
+const blob = `${repo}/blob/main`;
+---
+
+<BaseLayout
+  title="Contribute"
+  description="PhotoCull is open source (MIT). Report bugs, test your camera's RAW files, improve the docs, or pick up a good first issue."
+>
+  <section class="container page-head">
+    <span class="eyebrow">Open source · MIT</span>
+    <h1>Help build <span class="accent">PhotoCull</span></h1>
+    <p class="lead measure">
+      PhotoCull is a free, local-first culling app, developed in the open on
+      GitHub. You don't need to be a programmer to help, and if you are one, the
+      codebase is small enough to find your way around in an afternoon.
+    </p>
+  </section>
+
+  <section class="section container">
+    <div class="grid grid-2">
+      <div class="card">
+        <h2>No code needed</h2>
+        <ul class="contrib-list">
+          <li>
+            <strong>Report bugs.</strong> If something breaks or feels slow,
+            <a href={`${repo}/issues/new/choose`}>open an issue</a> with your
+            PhotoCull version, OS, and camera. A screenshot of the app beats
+            attaching photos, so please don't post pictures you don't want public.
+          </li>
+          <li>
+            <strong>Test with your camera.</strong> PhotoCull reads many RAW
+            formats, but not every body has been tried. Tell us how your camera's
+            files behave.
+          </li>
+          <li>
+            <strong>Suggest features.</strong> Tell us how you cull now and what
+            slows you down. Check the <a href={`${blob}/ROADMAP.md`}>roadmap</a> first.
+          </li>
+          <li>
+            <strong>Improve the docs.</strong> Spotted a confusing step in the
+            README or on this site? Fixes are welcome.
+          </li>
+          <li>
+            <strong>Spread the word.</strong> A GitHub star, or a mention to a
+            photographer friend, helps more people find it.
+          </li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>For developers</h2>
+        <p class="muted">
+          An Electron + React + TypeScript shell talks to a Python (FastAPI)
+          worker that does the heavy lifting: RAW decoding, scene grouping, focus,
+          eyes, exposure and aesthetic scoring, and XMP export.
+        </p>
+        <ul class="contrib-list">
+          <li>
+            <strong>Start with the guide.</strong>
+            <a href={`${blob}/CONTRIBUTING.md`}>CONTRIBUTING.md</a> covers setup
+            (Node 20+, Python 3.11+), the code layout, and the checks to run
+            before a pull request.
+          </li>
+          <li>
+            <strong>Pick a good first issue.</strong> The guide lists several
+            self-contained ones, from adding CI to rating frames straight from
+            the compare view.
+          </li>
+          <li>
+            <strong>Talk first on bigger changes.</strong> Open or comment on an
+            issue, so we agree on the approach before you spend the time.
+          </li>
+        </ul>
+        <div class="cta-row">
+          <a class="btn btn-primary" href={`${blob}/CONTRIBUTING.md`}>Read the guide</a>
+          <a class="btn btn-outline" href={repo}>View the source</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-soft">
+    <div class="container measure">
+      <h2>Ground rules</h2>
+      <ul class="checks">
+        <li><strong>Local-first.</strong> Culling works offline on your machine. Any cloud feature is optional and off by default.</li>
+        <li><strong>Originals are never modified.</strong> Decisions go to XMP sidecars and a small per-shoot database.</li>
+        <li><strong>No personal photos in the repo.</strong> Tests use generated images.</li>
+        <li><strong>Be kind.</strong> Everyone follows the <a href={`${blob}/CODE_OF_CONDUCT.md`}>code of conduct</a>.</li>
+        <li><strong>MIT licensed.</strong> Contributions are released under the same <a href={`${blob}/LICENSE`}>MIT License</a> as the rest of the project.</li>
+      </ul>
+      <p class="spaced">
+        Prefer to chip in another way? See <a href="/#support">Support PhotoCull</a>.
+      </p>
+    </div>
+  </section>
+
+  <Fragment slot="footer">
+    <p>
+      PhotoCull {version} · <a href={releaseNotesUrl}>Release notes</a> ·{' '}
+      <a href="/">Download</a> · <a href={repo}>Source</a>
+    </p>
+  </Fragment>
+</BaseLayout>

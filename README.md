@@ -2,8 +2,9 @@
 
 The public download page for [PhotoCull](https://photocull.infrarg.com) — a
 desktop photo-culling app for photographers. A small, static Astro site: hero,
-download cards, install instructions (including the Gatekeeper/SmartScreen
-workarounds for an unsigned app), and system requirements.
+download cards, install instructions (including the SmartScreen notes for the
+Windows build), system requirements, a support section, and a `/contribute`
+page.
 
 Sibling to `goldenbridges.infrarg.com` under the InfraRG umbrella — see the
 orchestrator's `PROJECTS.md`.

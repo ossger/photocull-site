@@ -19,6 +19,10 @@ edit, not a rebuild.
       in place of the `ContactSheet.astro` illustration.
 - [x] **M5 - App icon** (0.4.1 beta; favicon is now the mark).
 - [x] **M6 - Visual refresh** (2026-10-09), copy and facts unchanged.
+- [ ] **M7 - Support and contribute.** Config-driven support section (GitHub
+      Sponsors hidden until the account is approved) and a `/contribute` page.
+      Drafted 2026-11-26; goes live only after `PhotoCull`'s CONTRIBUTING,
+      ROADMAP and CODE_OF_CONDUCT are pushed, since the page links to them.
 
 ## Notes
 

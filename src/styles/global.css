@@ -352,7 +352,20 @@ code {
 }
 .hotkey-grid span { color: var(--ink-soft); }
 
-.support-row { margin-top: 1.5rem; }
+.support-grid { margin-top: 1.75rem; }
+.support-card { display: flex; flex-direction: column; gap: 0.75rem; }
+.support-card h3 { margin: 0; }
+.support-card p { margin: 0; }
+.support-card > .btn { margin-top: auto; align-self: flex-start; }
+.support-option { display: flex; flex-direction: column; gap: 0.4rem; }
+.support-option .btn { align-self: flex-start; }
+
+/* ---------- Contribute page ---------- */
+.page-head { padding-block: 3.5rem 1rem; }
+.page-head h1 { margin: 0.4rem 0 0.75rem; }
+.contrib-list { padding-left: 1.2rem; }
+.contrib-list li { margin-bottom: 0.9rem; }
+.contrib-list li strong { color: var(--ink); }
 
 /* ---------- Footer ---------- */
 .site-footer {

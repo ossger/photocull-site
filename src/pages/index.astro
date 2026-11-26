@@ -6,7 +6,7 @@ import PlatformIcon from '../components/PlatformIcon.astro';
 import { siteConfig } from '../config/site';
 import { version, beta, releaseNotesUrl, changelogUrl, downloads, downloadUrl, type Download } from '../config/release';
 
-const { notify } = siteConfig;
+const { notify, support } = siteConfig;
 
 const jsonLd = {
   '@context': 'https://schema.org',
@@ -243,14 +243,38 @@ const formats = [
     <div class="container">
       <h2>Support PhotoCull</h2>
       <p class="measure">
-        PhotoCull is free and open source (MIT). If it saves you time on a
-        shoot, a small donation keeps it moving. Bug reports and feature ideas
-        help just as much.
+        PhotoCull is free and open source (MIT), built by one independent
+        developer. There's no subscription and no upsell. If it saves you time on
+        a shoot, here's how you can help keep it moving.
       </p>
-      <div class="cta-row support-row">
-        <a class="btn btn-primary" href="https://buymeacoffee.com/ossger">Buy me a coffee</a>
-        <a class="btn btn-outline" href="https://github.com/ossger/PhotoCull">Source on GitHub</a>
-        <a class="btn btn-outline" href="https://github.com/ossger/PhotoCull/issues/new/choose">Report a bug or idea</a>
+      <div class="grid grid-3 support-grid">
+        <div class="card support-card">
+          <h3>Chip in</h3>
+          {support.platforms.filter((p) => p.enabled).map((p) => (
+            <div class="support-option">
+              <a class="btn btn-primary" href={p.url}>{p.label}</a>
+              <p class="muted fine">{p.blurb}</p>
+            </div>
+          ))}
+          <p class="muted fine flush">Contributions pay for code signing, test hardware, and development time.</p>
+        </div>
+        <div class="card support-card">
+          <h3>Spread the word</h3>
+          <p class="muted">
+            Star the project on GitHub, tell a photographer friend, or mention it
+            where you talk about your workflow. Getting the word out helps as much
+            as money does.
+          </p>
+          <a class="btn btn-outline" href={support.repo}>Star on GitHub</a>
+        </div>
+        <div class="card support-card">
+          <h3>Help build it</h3>
+          <p class="muted">
+            Report a bug, test it with your camera's RAW files, improve the docs,
+            or pick up a good first issue.
+          </p>
+          <a class="btn btn-outline" href="/contribute">How to contribute</a>
+        </div>
       </div>
     </div>
   </section>
@@ -258,7 +282,9 @@ const formats = [
   <Fragment slot="footer">
     <p>
       PhotoCull {version} · <a href={releaseNotesUrl}>Release notes</a> ·{' '}
-      <a href={changelogUrl}>All versions</a>
+      <a href={changelogUrl}>All versions</a> ·{' '}
+      <a href="/contribute">Contribute</a> ·{' '}
+      <a href={support.repo}>Source</a>
     </p>
   </Fragment>
 </BaseLayout>

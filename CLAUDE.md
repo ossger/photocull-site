@@ -1,10 +1,12 @@
 # photocull-site — Operating Instructions
 
-The public download page for PhotoCull, at `photocull.infrarg.com`. A single
-static page: hero, download cards, install instructions, system requirements.
+The public download page for PhotoCull, at `photocull.infrarg.com`. A small
+static site: the main page (hero, download cards, install instructions, system
+requirements, support) plus a `/contribute` page for would-be contributors.
 Built with **Astro 5**, static output, no framework beyond that — no Tailwind,
-no MDX, no content collections. This is a one-page site; keep it that way
-unless the scope genuinely grows.
+no MDX, no content collections. Keep it that small unless the scope genuinely
+grows. Support links live in `src/config/site.ts` (`support.platforms`); a
+platform shows only when `enabled: true`.
 
 Roadmap (if any): `PLAN.md`.
 
