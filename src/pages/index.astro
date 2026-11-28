@@ -199,7 +199,7 @@ const formats = [
           <li>Everything runs on your computer — scoring, faces, RAW decoding, all local and offline.</li>
           <li>No account, no cloud upload, no telemetry.</li>
           <li>Your picks and ratings are saved next to your photos, in a small database in a <code>.photocull</code> folder inside the shoot itself.</li>
-          <li>Exports write standard <code>.xmp</code> sidecar files next to your originals — nothing is moved or renamed unless you use the optional import tool.</li>
+          <li>Export writes standard XMP that Lightroom, Camera Raw and Capture One read. A raw file is never modified: it gets a <code>.xmp</code> sidecar beside it, and an existing Adobe sidecar is updated in place with its edits kept. A JPEG with no raw beside it gets the XMP inside the file, because Adobe reads nothing else for JPEGs; only the metadata is rewritten, never the image. Nothing is written until you press Export, and nothing is moved or renamed unless you use the optional import tool.</li>
         </ul>
       </div>
       <div class="box box-ok">

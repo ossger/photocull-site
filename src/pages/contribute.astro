@@ -90,7 +90,7 @@ const blob = `${repo}/blob/main`;
       <h2>Ground rules</h2>
       <ul class="checks">
         <li><strong>Local-first.</strong> Culling works offline on your machine. Any cloud feature is optional and off by default.</li>
-        <li><strong>Originals are never modified.</strong> Decisions go to XMP sidecars and a small per-shoot database.</li>
+        <li><strong>Pictures are never re-encoded.</strong> Decisions go to a small per-shoot database, and on Export to XMP: a sidecar next to each raw, or the metadata block of a standalone JPEG. Image data is never touched.</li>
         <li><strong>No personal photos in the repo.</strong> Tests use generated images.</li>
         <li><strong>Be kind.</strong> Everyone follows the <a href={`${blob}/CODE_OF_CONDUCT.md`}>code of conduct</a>.</li>
         <li><strong>MIT licensed.</strong> Contributions are released under the same <a href={`${blob}/LICENSE`}>MIT License</a> as the rest of the project.</li>
