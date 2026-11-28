@@ -213,10 +213,36 @@ code {
   box-shadow: 0 30px 60px -30px rgb(0 0 0 / 0.5);
 }
 
+/* The real app screenshot in the hero frame (PLAN M4). The frame stays dark in both themes, so the
+   caption colour is fixed rather than a theme token. */
+.hero-shot { margin: 0; padding: 0.6rem; }
+.hero-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: calc(var(--radius-lg) - 6px);
+}
+.hero-shot figcaption {
+  padding: 0.55rem 0.3rem 0.1rem;
+  font-size: 0.8rem;
+  color: #9aa3b2;
+}
+
 /* ---------- How it works ---------- */
 .how-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1.25rem; }
 .how-card { position: relative; padding-top: 1.75rem; }
 .how-card p { margin: 0; }
+.app-shot { margin: 2.25rem 0 0; }
+.app-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-lg);
+  background: #0b0e14;
+  box-shadow: 0 30px 60px -30px rgb(0 0 0 / 0.5);
+}
+.app-shot figcaption { margin-top: 0.75rem; text-align: center; }
 .how-num {
   display: inline-grid;
   place-items: center;

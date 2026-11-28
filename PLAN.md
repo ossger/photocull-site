@@ -13,10 +13,10 @@ edit, not a rebuild.
 - [ ] **M2 - Windows build added.** Once `PhotoCull` has a validated 0.x.y
       Windows installer: flip `win-x64` to available in `release.ts`.
 - [x] **M3 - Intel macOS build added** (0.4.1 beta).
-- [ ] **M4 - Screenshots.** A scrubbed sample-shoot screenshot or two in the
-      hero/getting-started sections, once captured (SECURITY.md T0 - no real
-      library paths or personal photos visible). Swap them into the hero stage
-      in place of the `ContactSheet.astro` illustration.
+- [x] **M4 - Screenshots** (2026-11-28). The loupe view replaces the
+      `ContactSheet.astro` illustration in the hero, and the compare view sits
+      under how-it-works. Sample photos from Unsplash; no real library paths or
+      personal photos (T0).
 - [x] **M5 - App icon** (0.4.1 beta; favicon is now the mark).
 - [x] **M6 - Visual refresh** (2026-10-09), copy and facts unchanged.
 - [ ] **M7 - Support and contribute.** Config-driven support section (GitHub

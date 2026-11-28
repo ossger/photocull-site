@@ -1,7 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import NotifyMe from '../components/NotifyMe.astro';
-import ContactSheet from '../components/ContactSheet.astro';
 import PlatformIcon from '../components/PlatformIcon.astro';
 import { siteConfig } from '../config/site';
 import { version, beta, releaseNotesUrl, changelogUrl, downloads, downloadUrl, type Download } from '../config/release';
@@ -56,9 +55,17 @@ const formats = [
           </p>
         )}
       </div>
-      <div class="hero-art">
-        <ContactSheet />
-      </div>
+      <figure class="hero-art hero-shot">
+        <img
+          src="/screenshots/loupe.webp"
+          width="1600"
+          height="1000"
+          alt="PhotoCull's loupe view: a list of scenes on the left, the selected photo large in the middle with its focus, exposure and aesthetic scores, and a filmstrip of the scene's frames ranked by score, with picks and rejects marked."
+          fetchpriority="high"
+          decoding="async"
+        />
+        <figcaption>The loupe view. Sample photos from Unsplash.</figcaption>
+      </figure>
     </div>
   </section>
 
@@ -81,6 +88,17 @@ const formats = [
         <p class="muted">Step through with the arrow keys, rate as you go, then export standard XMP sidecars for Lightroom or Capture One.</p>
       </div>
     </div>
+    <figure class="app-shot">
+      <img
+        src="/screenshots/compare.webp"
+        width="1600"
+        height="1000"
+        alt="Compare view: four frames from the same scene side by side, each with its score, with pick badges on the keepers and the scene's filmstrip below."
+        loading="lazy"
+        decoding="async"
+      />
+      <figcaption class="muted fine">Compare up to four frames side by side, zoomed together, then pick the keeper.</figcaption>
+    </figure>
   </section>
 
   <!-- Download -->
