@@ -10,7 +10,7 @@
 
 const REPO = 'ossger/photocull-releases';
 
-export const version = '0.4.1';
+export const version = '0.4.2';
 
 /** Public beta: shows a Beta badge and a report-issues line on the page. */
 export const beta = true;
@@ -37,8 +37,8 @@ export const downloads: Download[] = [
     icon: '🍎',
     available: true,
     file: `PhotoCull-${version}-macOS-arm64.dmg`,
-    size: '257 MB',
-    sha256: '6d494235808339e778d5ebdbb86aeff0607c6a1a735d5b948e1d4d9b9fbbc37c',
+    size: '258 MB',
+    sha256: '7f4031c0cced4e494d196c48b1cebea4fafc494d369eedee599f161f66f8aee5',
   },
   {
     id: 'mac-x64',
@@ -47,16 +47,18 @@ export const downloads: Download[] = [
     icon: '🍎',
     available: true,
     file: `PhotoCull-${version}-macOS-x64.dmg`,
-    size: '305 MB',
-    sha256: '64b347011c3bbac6568d8323cb81a81f1d1484ba7894fbfc5c3b16a7b2cc8d2e',
+    size: '306 MB',
+    sha256: 'd85964103d9aded120d4b254bdfb89ae307f1639c8b0fad64561f694baf97f1c',
   },
   {
     id: 'win-x64',
     platform: 'Windows',
     label: '64-bit',
     icon: '🪟',
-    available: false,
-    note: 'Coming soon',
+    available: true,
+    file: `PhotoCull-${version}-Windows-x64.exe`,
+    size: '201 MB',
+    sha256: '09670fcae58c59a89ef9a4429cff438f165def8e525d32f4e6cf6b441ed84073',
   },
 ];
 
